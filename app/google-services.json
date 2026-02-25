@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "549770049774",
+    "project_id": "lonelytwitter-dc5072fc",
+    "storage_bucket": "lonelytwitter-dc5072fc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:549770049774:android:031e581771a2ca36b79bff",
+        "android_client_info": {
+          "package_name": "com.example.lab5_starter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKid4WFReQL-FYvOrASWeoBw8nBRIgqcQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
